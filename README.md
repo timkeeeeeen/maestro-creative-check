@@ -33,6 +33,12 @@ A 1080 × 1350 feed export can pass while `matches_canvas` is false. Decide whet
 
 Exit codes are 0 for all passes, 1 for any failed check or review and 2 for invalid input. Only top-level .jpg, .jpeg and .png names are checked. The tool applies EXIF orientation and leaves files unchanged. CSV output prefixes potentially active spreadsheet formulas in filenames with an apostrophe. JSON retains the original names. Reports include filenames and content hashes, so review them before sharing.
 
+## Review a batch with your designer
+
+Run `uv run check.py ./exports --json > review.json`, then open the file in the [report viewer](https://timkeeeeeen.github.io/maestro-creative-check/). Filter by placement and print the checks you want to share. The viewer processes the report in your browser. It shows filenames, so check the printed view before sending it to anyone.
+
+Use [Discussions](https://github.com/timkeeeeeen/maestro-creative-check/discussions) for questions about your results. Start with [why a passing image can still need a crop check](https://github.com/timkeeeeeen/maestro-creative-check/discussions/1). Use made-up filenames and leave client files out of public threads.
+
 ## Scope and verification
 
 The [image rules and source links](https://maestrogtm.com/facebook-ad-sizes/#current-facebook-and-instagram-image-ad-sizes) reflect the Awareness objective checked September 30, 2026. This version uses that snapshot. It does not check video, carousel layouts, safe zones, policy, final crops or platform acceptance. Confirm the live placement preview before publishing.

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Creative Check · Review Meta ad exports | Maestro</title>
+<meta name="description" content="Open a local Maestro Creative Check JSON report. Review Facebook and Instagram image exports by placement, flag mismatches and print a checklist.">
+<link rel="stylesheet" href="style.css"><script src="report.js" defer></script></head>
+<body><main>
+<header><b><i>m</i> Maestro</b><a href="https://github.com/timkeeeeeen/maestro-creative-check">Get the batch checker ↗</a></header>
+<div class="intro"><div><small>CREATIVE CHECK &nbsp; / &nbsp; META ADS</small><h1>Review your exports</h1>
+<p>See which files need a fix and which need a crop check before handoff.</p></div>
+<div class="actions"><label class="load">Open JSON report<input type="file" accept=".json,application/json" id="file"></label><button id="print">Print view</button></div></div>
+<details><summary>How do I create a report?</summary>
+<p>From the <a href="https://github.com/timkeeeeeen/maestro-creative-check#run-it">Creative Check project</a>, run this command on a folder of still JPG and PNG exports. Open the resulting file above.</p>
+<pre>uv run check.py ./exports --json &gt; review.json</pre><p>Your report stays in this tab. The viewer accepts up to 2,000 rows and 5 MB. Filenames appear in printouts. Review them before sharing.</p></details>
+<p id="error" role="alert"></p>
+<section><div class="row"><strong id="mode">Sample report</strong><button id="reset">Show sample</button></div>
+<div id="filters" role="group" aria-label="Filter report"></div>
+<div class="row"><span id="count" role="status"></span><label>Placement <select id="placement" aria-label="Placement"></select></label></div>
+<table><thead><tr><th>File &amp; size</th><th>Placement</th><th>Result</th><th>Next step</th></tr></thead><tbody id="results"></tbody></table>
+<p id="empty" hidden>No rows match these filters.</p></section>
+<footer><h2>Before you hand off</h2>
+<p>A pass covers the checker’s file rules. Preview every placement in Meta to confirm the crop, text and button.</p>
+<a href="https://maestrogtm.com/facebook-ad-sizes/#how-to-repair-the-common-mismatches">Fix common file issues ↗</a>
+<a href="https://maestrogtm.com/facebook-ad-sizes/#the-production-handoff">Use the production handoff ↗</a>
+<a href="https://github.com/timkeeeeeen/maestro-creative-check/discussions">Ask a question ↗</a></footer>
+</main></body></html>
